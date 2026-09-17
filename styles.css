@@ -362,6 +362,12 @@ body {
   margin: 0 0 0.75rem;
 }
 
+.experience-location {
+  font-size: 0.875rem;
+  color: var(--text-dim);
+  margin: -0.5rem 0 0.75rem;
+}
+
 .experience-points {
   margin: 0;
   padding: 0;
